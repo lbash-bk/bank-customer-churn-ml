@@ -1,8 +1,30 @@
-venv/
+# Python
 __pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+
+# Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
 .ipynb_checkpoints/
-*.pyc
+
+# Secrets and local configuration
 .env
 .streamlit/secrets.toml
 
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Local data (review before committing if you intentionally publish sample data)
 data/
+*.csv
+*.xlsx
